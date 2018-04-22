@@ -8,7 +8,7 @@
 ## Testing
 * 100% code coverage
 
-# Additions
+# Additions / Changes
 ## General
 * Provide framework to add new analyses
 
