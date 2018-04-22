@@ -9,3 +9,9 @@
 * 100% code coverage
 
 # Additions
+## General
+* Provide framework to add new analyses
+
+## Functionality
+* Perform Reduction analysis
+* Perform Resolving Power analysis
